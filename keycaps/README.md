@@ -8,6 +8,26 @@
 | [corne-akko-penguin](corne-akko-penguin) | [vvhg1/clp-keycaps](https://github.com/vvhg1/clp-keycaps) | overlapping bodies merged, one cap per file | GPL-3.0 |
 | [cheapino-tecsee-medium](cheapino-tecsee-medium) | same | same, plus a 3.4 mm longer stem | GPL-3.0 |
 
+## Where each cap goes
+
+**Dartyl:** KLP Thumb 90deg and Chicago Steno Convex go on the thumbs, Homing on the index home keys, the rest anywhere.
+
+**Corne and Cheapino:** same layout, but the caps are not interchangeable (the Cheapino's have a longer stem).
+
+| Cap | Keys | Which way round |
+|---|---|---|
+| Tilt7 | top row | low edge toward you |
+| Tilt7 Slant10 rises-left | top row: left hand's outer pinky, right hand's inner index | low edge toward you, high side away from the middle finger |
+| Tilt7 Slant10 rises-right | top row: right hand's outer pinky, left hand's inner index | same |
+| Saddle | home row | either |
+| Saddle LowSide (optional) | home row: pinky, index | lowered side toward the slanted column next to it |
+| Saddle LowSide Homing (optional) | home row: index | lowered side toward the inner index column |
+| Tilt14 Doubleslant | home row: outer pinky, inner index | high side away from the middle finger |
+| Tilt14 | bottom row | high edge toward you |
+| Tilt14 Slant10 rises-left | bottom row: right hand's outer pinky, left hand's inner index | high edge toward you, high side away from the middle finger |
+| Tilt14 Slant10 rises-right | bottom row: left hand's outer pinky, right hand's inner index | same |
+| Thumb | thumbs | lowered edge toward you |
+
 ## Other switches
 
 - **Dartyl sets:** any Choc V1 switch. Not Choc V2, which has a cross stem.

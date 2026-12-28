@@ -5,7 +5,7 @@
 - [`dartyl/prints/`](dartyl/prints/): left/right cases, bottoms, and USB-C controller holders—one of each per hand.
 - [`keycaps/`](keycaps/): cap sets for the Dartyl (Choc V1), a Corne v3 (Akko Penguin) and a Cheapino (Tecsee Medium).
 - [`levers/`](levers/): thumb levers for the same three boards, with assembly steps.
-- [`PRINT-LIST.md`](PRINT-LIST.md): every keycap and lever file, with quantity, purpose and material.
+- [`PRINT-LIST.md`](PRINT-LIST.md): what to print, how many, and the print settings.
 - [`_archive_lever-keycaps/`](_archive_lever-keycaps/): the original lever files. They don't work on this board; kept for reference and as the source of the new ones.
 
 ## Source and original instructions
