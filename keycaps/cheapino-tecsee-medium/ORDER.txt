@@ -1,0 +1,17 @@
+# 42key-tecsee: upload every file below, quantity = caps + 1 spare. One cap per file, one watertight solid each.
+# Left hand (L) as listed; right hand (R) is the mirror image. "full set" covers every key; "extra" = optional swap-ins.
+# set	file	quantity (caps + spare)	where and how
+full set	CLP_Tilt7_Slant10 v17 rises-left TecseeStem+3.4mm.stl	3	top outer pinky (L), top inner index (R). Fit: low edge toward you; high side away from the middle finger
+full set	CLP_Tilt7_Slant10 v17 rises-right TecseeStem+3.4mm.stl	3	top outer pinky (R), top inner index (L). Fit: low edge toward you; high side away from the middle finger
+full set	CLP_Tilt7 v8 TecseeStem+3.4mm.stl	9	top pinky (L), top pinky (R), top ring (L), top ring (R), top middle (L), top middle (R), top index (L), top index (R). Fit: low edge toward you
+full set	CLP_Tilt14_Doubleslant v6 TecseeStem+3.4mm.stl	5	home outer pinky (L), home outer pinky (R), home inner index (L), home inner index (R). Fit: high side away from the middle finger
+full set	CLP_Saddle v2 TecseeStem+3.4mm.stl	9	home pinky (L), home pinky (R), home ring (L), home ring (R), home middle (L), home middle (R), home index (L), home index (R). Fit: either way round
+full set	CLP_Tilt14_Slant10 v15 rises-right TecseeStem+3.4mm.stl	3	bot outer pinky (L), bot inner index (R). Fit: turned around: high edge toward you; high side away from the middle finger
+full set	CLP_Tilt14_Slant10 v15 rises-left TecseeStem+3.4mm.stl	3	bot outer pinky (R), bot inner index (L). Fit: turned around: high edge toward you; high side away from the middle finger
+full set	CLP_Tilt14 v10 TecseeStem+3.4mm.stl	9	bot pinky (L), bot pinky (R), bot ring (L), bot ring (R), bot middle (L), bot middle (R), bot index (L), bot index (R). Fit: turned around: high edge toward you
+full set	CLP_Thumb v8 TecseeStem+3.4mm.stl	7	thumb (L) x3, thumb (R) x3. Fit: lowered edge toward you
+extra	CLP_Saddle_LowSide_Homing v1 TecseeStem+3.4mm.stl	3	home index (L), home index (R). Fit: lowered side toward the inner index column
+extra	CLP_Saddle_LowSide v5 TecseeStem+3.4mm.stl	5	home pinky (L), home pinky (R), home index (L), home index (R). Fit: lowered side toward the leaning stretch-column neighbour
+# full set: 42 caps + 9 spares = 51 prints
+# extra: 6 caps + 2 spares = 8 prints
+# total: 48 caps + 11 spares = 59 prints

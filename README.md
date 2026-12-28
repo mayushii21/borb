@@ -1,16 +1,19 @@
-# Dartyl Choc 36 + lever keycaps
+# Dartyl Choc 36, keycaps and thumb levers
 
 ## Prints
 
 - [`dartyl/prints/`](dartyl/prints/): left/right cases, bottoms, and USB-C controller holders—one of each per hand.
-- [`lever-keycaps/prints/`](lever-keycaps/prints/): left/right bases and left/right paddles in both 15 mm and angled 17 mm versions. Each lever uses one base, one paddle, and a 0.7 mm metal hinge pin.
+- [`keycaps/`](keycaps/): cap sets for the Dartyl (Choc V1), a Corne v3 (Akko Penguin) and a Cheapino (Tecsee Medium).
+- [`levers/`](levers/): thumb levers for the same three boards, with assembly steps.
+- [`PRINT-LIST.md`](PRINT-LIST.md): every keycap and lever file, with quantity, purpose and material.
+- [`_archive_lever-keycaps/`](_archive_lever-keycaps/): the original lever files. They don't work on this board; kept for reference and as the source of the new ones.
 
 ## Source and original instructions
 
 - [Dartyl source](dartyl/source/) · [holder source](dartyl/reference/things/boards/dartyl_choc/usb_holder.scad) · [left mirror](dartyl/source/usb_holder_left.scad) · [original Dartyl README](dartyl/reference/README.md) · [original Choc board instructions](dartyl/reference/things/boards/dartyl_choc/README.md)
-- [Lever source](lever-keycaps/source/) · [original lever instructions](lever-keycaps/reference/README.md)
+- [Lever build script](levers/source/build_levers.py) · [original lever CAD](_archive_lever-keycaps/source/) · [original lever instructions](_archive_lever-keycaps/reference/README.md)
 
-The original Dartyl instructions describe the 34-key version. This version adds a third thumb key per hand, replaces the curved thumb-to-index base wall (which has no room beside the added key and generated no solid) with a straight one that the bottom plate follows, reduces ring/pinky splay, and adds Choc V1 hotswap cases with M4-attached bottoms. The lever print files include mirrored left/right paddles derived from the original CAD.
+The original Dartyl instructions describe the 34-key version. This version adds a third thumb key per hand, replaces the curved thumb-to-index base wall (which has no room beside the added key and generated no solid) with a straight one that the bottom plate follows, reduces ring/pinky splay, and adds Choc V1 hotswap cases with M4-attached bottoms.
 
 Use OpenSCAD's CGAL backend when exporting the USB holder source.
 
