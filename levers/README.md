@@ -1,10 +1,10 @@
 # Levers for the thumb keys
 
-Based on [dohn-joh/keycaps](https://github.com/dohn-joh/keycaps). The original files (`_archive_lever-keycaps/`) don't work here:
+Based on [dohn-joh/keycaps](https://github.com/dohn-joh/keycaps). The [original files](../_archive_lever-keycaps) don't work here:
 the Dartyl's thumb switches are turned 90°, so the original Choc lever runs out of travel before the switch actuates, and the original MX lever doesn't press a standard MX stem.
 These keep the original thumb walls; the hinge, heel, rest stop and MX base are new. On the Dartyl the walls also lean outward, because its outer thumb keys tilt 25° toward the middle one: with upright walls, a wide thumb on the middle key would press both levers too. **Checked in CAD only, not yet test-printed.**
 
-Quantities and settings: [`PRINT-LIST.md`](../PRINT-LIST.md). Rebuild all files: `python source/build_levers.py`.
+Files, quantities and settings: [PRINT-LIST.md](../PRINT-LIST.md#levers). Rebuild all files with [source/build_levers.py](source/build_levers.py).
 
 ## Where they sit
 
@@ -44,5 +44,5 @@ Angled paddles: looking down at the board, `_right` goes left of the middle thum
 A stem up to 0.3 mm below its range gives a little free play (tape fixes it). A stem above its range is held slightly pressed: fine on linears, but it eats into a tactile bump.
 Sources: Tecsee 6.81 mm from the manufacturer's drawing, Choc V1 5.8 mm from Kailh's drawing. Akko publishes no height for the Penguin: it measures 9.9 mm in Akko's own product renders, and the Cherry standard is 10.2 mm; the base suits both.
 On a switch with the full 4.0 mm travel, an angled paddle may stop up to 0.5 mm before the switch does. That is well past the actuation point, so it still works normally.
-For any other height, set `CROSS_TOP` in `source/build_levers.py` and rebuild. The paddles stay the same.
+For any other height, set `CROSS_TOP` in [source/build_levers.py](source/build_levers.py) and rebuild. The paddles stay the same.
 Only the three switches in the print list were checked in detail. Others are judged from published dimensions, so print one lever first.
